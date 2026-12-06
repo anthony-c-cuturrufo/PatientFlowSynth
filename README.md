@@ -7,6 +7,8 @@ conflicting evidence, then checks the agent's answers, citations, and searches.
 Code accompanying **PatientFlowSynth: Evaluating FHIR Agents with Matched Patient
 Charts**, accepted to the ML4H 2026 Proceedings Track.
 
+[Read the paper](https://arxiv.org/abs/2611.31521) · [Get the data](#get-the-data) · [Citation](#citation)
+
 This repository contains the source code, a runnable demo, and tests. It includes
 chart generation, verification, scoring, and agent execution. The CLI generates
 depth-one/two tasks; the depth-three builder is available through the Python API.
@@ -72,7 +74,25 @@ ruff check .
 Tests run offline. For locked dependencies, use `uv sync --extra dev --locked`
 and prefix commands with `uv run`.
 
-## Citation and License
+## Citation
 
-Citation metadata is in [CITATION.cff](CITATION.cff). Code is licensed under
-[Apache-2.0](LICENSE).
+If you use PatientFlowSynth in your research, please cite the
+[ML4H 2026 paper](https://arxiv.org/abs/2611.31521).
+
+```bibtex
+@inproceedings{cuturrufo2026patientflowsynth,
+  title     = {{PatientFlowSynth}: Evaluating {FHIR} Agents with Matched Patient Charts},
+  author    = {Cuturrufo, Anthony and Ghosh, Ratul and Khatwani, Devashish and Kenthapadi, Krishnaram},
+  booktitle = {Machine Learning for Health (ML4H)},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {346},
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2611.31521}
+}
+```
+
+GitHub citation metadata is in [CITATION.cff](CITATION.cff).
+
+## License
+
+Code is licensed under [Apache-2.0](LICENSE).
