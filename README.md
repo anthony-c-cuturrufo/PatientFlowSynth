@@ -7,7 +7,7 @@ conflicting evidence, then checks the agent's answers, citations, and searches.
 Code accompanying **PatientFlowSynth: Evaluating FHIR Agents with Matched Patient
 Charts**, accepted to the ML4H 2026 Proceedings Track.
 
-[Read the paper](https://arxiv.org/abs/2611.31521) · [Get the data](#get-the-data) · [Citation](#citation)
+[Read the paper](https://arxiv.org/abs/2611.31521) · [2-minute video overview](https://github.com/anthony-c-cuturrufo/PatientFlowSynth/releases/tag/overview-v1.0.0) · [Get the data](#get-the-data) · [Citation](#citation)
 
 This repository contains the source code, a runnable demo, and tests. It includes
 chart generation, verification, scoring, and agent execution. The CLI generates
